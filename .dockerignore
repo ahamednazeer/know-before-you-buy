@@ -1,0 +1,10 @@
+node_modules
+.next
+dist
+*.db
+.env
+.git
+.gitignore
+README.md
+SYSTEM_ARCHITECTURE.md
+.gemini
